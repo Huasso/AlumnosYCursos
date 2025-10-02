@@ -5,7 +5,6 @@ public class Alumno {
     private String rut;
 
     public Alumno(){
-
     }
 
     public Alumno(String nombre, String carrera, String rut) {
@@ -35,10 +34,6 @@ public class Alumno {
         return rut;
     }
 
-    public void setRut(String rut) {
-        this.rut = rut;
-    }
-
     // Méthodo para mostrar información
     public void mostrarInfo() {
         System.out.println("Nombre: " + nombre);
@@ -53,4 +48,11 @@ public class Alumno {
                 ", rut='" + rut + '\'' +
                 '}';
     }
+
+    public static Alumno alumno1 = new Alumno("Juan", "Informatica", "12.345.678-9");
+    public static Alumno alumno2 = new Alumno("Maria", "Informatica", "98.765.432-1");
+    public static Alumno alumno3 = new Alumno("Pedro", "Informatica", "11.111.111-1");
+    public static Alumno alumno4 = new Alumno("Damian", "Informatica", "12.324.454-6");
+    public static Alumno alumno5 = new Alumno("Alexis", "Electrica", "24.653.975-k");
+
 }
